@@ -1,0 +1,61 @@
+using System;
+
+namespace perro
+{
+    // Clase Perro
+    public class Perro
+    {
+        public string Nombre { get; set; } = "";
+        public int Edad { get; set; }
+        public string Raza { get; set; } = "";
+
+        public Perro(string nombre, int edad, string raza)
+        {
+            Nombre = nombre;
+            Edad = edad;
+            Raza = raza;
+        }
+
+        public void Ladrar()
+        {
+            Console.WriteLine("Guau");
+        }
+
+        public void Llamar()
+        {
+            Console.WriteLine($"Hola, soy {Nombre}, raza {Raza}, tengo {Edad} años.");
+        }
+    }
+
+    // Clase Mesa
+    public class Mesa
+    {
+        public int Patas { get; set; }
+        public string Marca { get; set; } = "";
+        public string Color { get; set; } = "";
+
+        public Mesa(int patas, string marca, string color)
+        {
+            Patas = patas;
+            Marca = marca;
+            Color = color;
+        }
+
+        public void Sentarse()
+        {
+            Console.WriteLine($"Te sentaste en una silla {Color}");
+        }
+    }
+    public class Program
+    {
+        public static void Main(string[] args)
+        {
+            var miPerro = new Perro("Thor", 4, "Dogo Argentino");
+            miPerro.Ladrar();
+            miPerro.Llamar();
+
+            var miMesa = new Mesa(4, "IKEA", "roja");
+            miMesa.Sentarse();
+        }
+    }
+}
